@@ -1,10 +1,6 @@
 <div class="post-content">
 <p>这里收集一下本人网站所撰写的文章，因为域名老是被墙，换来换去的，现在直接在 WIKI 备份一下，不怕看不到了。</p>
 
-<h2 id="资助-v2ray">资助 V2Ray</h2>
-
-<p>请考虑 <a href="https://www.v2ray.com/chapter_00/02_donate.html" rel="nofollow" target="_blank">资助 V2Ray 发展</a>。</p>
-
 <h2 id="温馨提示">温馨提示</h2>
 
 <p>此 WIKI 仅作备份使用，内容可能无法与网站保持同步。</p>
